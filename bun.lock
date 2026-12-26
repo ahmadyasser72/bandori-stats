@@ -65,7 +65,7 @@
         "@bandori-stats/bestdori": "workspace:*",
         "@bandori-stats/database": "workspace:*",
         "@bufbuild/protobuf": "2.16.0",
-        "@isaacs/ttlcache": "2.1.5",
+        "@isaacs/ttlcache": "3.0.2",
         "@trigger.dev/sdk": "4.7.4",
         "ai": "7.0.140",
         "discord.js": "14.27.0",
@@ -496,7 +496,7 @@
 
     "@isaacs/fs-minipass": ["@isaacs/fs-minipass@4.0.1", "", { "dependencies": { "minipass": "^7.0.4" } }, "sha512-wgm9Ehl2jpeqP3zw/7mo3kRHFp5MEDhqAdwy1fTGkHAwnkGOVsgpvQhL8B5n1qlb01jV3n/bI0ZfZp5lWA1k4w=="],
 
-    "@isaacs/ttlcache": ["@isaacs/ttlcache@2.1.5", "", {}, "sha512-VwGZqqjAWPICTmxUZnbpEfO60LhPWzquik+bmyXGY7pYRn6diEvCI5i6Ca+J6o2y4vS73HrpuMTo2dOvUevH8w=="],
+    "@isaacs/ttlcache": ["@isaacs/ttlcache@3.0.2", "", {}, "sha512-mqgwInSkRogs8m8M6ct/AL8y6zIt3xDdXwTxW44217Y7ZPxN3c1Kj9INFA3qWKKqIRMO/pLYUfDuLsACa1w0AQ=="],
 
     "@jridgewell/gen-mapping": ["@jridgewell/gen-mapping@0.3.13", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.5.0", "@jridgewell/trace-mapping": "^0.3.24" } }, "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA=="],
 
